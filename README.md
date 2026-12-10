@@ -22,6 +22,7 @@
 <p align="left">
   <a href="https://www.linkedin.com/in/sufiinamulhassan/"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" /></a>&nbsp;&nbsp;
   <a href="https://scholar.google.com/citations?hl=en&user=x5oepb4AAAAJ"><img src="https://cdn.simpleicons.org/googlescholar/4285F4" alt="Google Scholar" height="30" /></a>&nbsp;&nbsp;
+  <a href="https://orcid.org/0009-0009-9714-621X"><img src="https://cdn.simpleicons.org/orcid/A6CE39" alt="ORCID" height="30" /></a>&nbsp;&nbsp;
   <a href="https://www.upwork.com/freelancers/~016fee158fedc93410"><img src="https://cdn.simpleicons.org/upwork/14A800" alt="Upwork" height="30" /></a>&nbsp;&nbsp;
   <a href="https://www.freelancer.com.pe/u/sufiinamulhassan"><img src="https://cdn.simpleicons.org/freelancer/29B2FE" alt="Freelancer" height="30" /></a>&nbsp;&nbsp;
   <a href="https://www.kaggle.com/sufiinamulhassan"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/kaggle.svg" alt="Kaggle" height="30" /></a>&nbsp;&nbsp;

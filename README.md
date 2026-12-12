@@ -9,7 +9,7 @@
 
 - 🔭 I build AI agents for HR, procurement and sales at **[Gezora.ai](https://gezora.ai)**
 
-- 👨‍💻 See my work on **[my portfolio](https://inamulhassan-ai-engineer-portfolio.vercel.app/)**, or try **[MindMirror.AI](https://mindmirror-ai-pk.vercel.app/)** and **[CalcScholar](https://calcscholar.com/)**
+- 👨‍💻 See my work on **[my portfolio](https://www.sufiinamulhassan.dev)**, or try **[MindMirror.AI](https://mindmirror-ai-pk.vercel.app/)** and **[CalcScholar](https://calcscholar.com/)**
 
 - 🏆 **National Finalist (Top 100)** at Alibaba Cloud AI Hackathon Pakistan 2026, and co-author of **[a paper on LLM document comparison](https://ijournalar.com/site/index.php/ijar/article/view/709/515)**
 
